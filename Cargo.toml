@@ -14,13 +14,13 @@ exclude = [".github"]
 
 [features]
 default = ["std"]
-std = ["alloc", "num-traits/std"]
+std = ["alloc", "num-traits/std", "easer/std"]
 alloc = []
-libm = ["num-traits/libm"]
+libm = ["num-traits/libm", "easer/libm"]
 
 [dependencies]
 num-traits = { version = "0.2", default-features = false }
-easer = { version = "0.2", default-features = false, optional = true }
+easer = { version = "0.3", default-features = false, optional = true }
 
 [dev-dependencies]
 assert_approx_eq = "1.0"
