@@ -5,7 +5,6 @@ authors = ["leod <subtle.frustration@proton.me>"]
 edition = "2018"
 license = "MIT"
 description = "A small library for parameterized inbetweening"
-homepage = "https://github.com/leod/pareen"
 documentation = "https://docs.rs/pareen"
 repository = "https://github.com/leod/pareen"
 keywords = ["animation", "combinators", "tween", "easing"]
@@ -14,13 +13,13 @@ exclude = [".github"]
 
 [features]
 default = ["std"]
-std = ["alloc", "num-traits/std"]
+std = ["alloc", "num-traits/std", "easer/std"]
 alloc = []
-libm = ["num-traits/libm"]
+libm = ["num-traits/libm", "easer/libm"]
 
 [dependencies]
 num-traits = { version = "0.2", default-features = false }
-easer = { version = "0.2", default-features = false, optional = true }
+easer = { version = "0.3", default-features = false, optional = true }
 
 [dev-dependencies]
 assert_approx_eq = "1.0"
